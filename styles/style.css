@@ -1,0 +1,185 @@
+body {
+    font-family: "Inter", sans-serif;
+    background-color: #FFFFFF;
+    color: #33383F;
+    width: 1440px;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+    font-size: 15px;
+}
+
+.container {
+    max-width: 1130px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.header__top-info {
+    display: flex;
+    justify-content: start;
+    gap: 40px;
+}
+.header__navigation-list,.header__links{
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+.header__inner {
+    display: flex;
+    justify-content: space-between;
+}
+#sign_up{
+    color: #0070A0;
+}
+#book_link {
+    background-color: #0070A0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFFFFF;
+    width: 140px;
+    height: 36px;
+}
+.header{
+    padding-top: 20px;
+}
+.header__navigation-item{
+    color: #33383F;
+}
+.header__title{
+    display: flex;
+    padding-top: 70px;
+}
+.title{
+    font-family: "Fraunces", serif;
+    font-size: 58px;
+    font-style: inherit;
+    line-height: 64px
+}
+.text_info{
+    padding-top: 35px;
+    width: 350px;
+    font-size: 20px;
+    line-height: 30px
+}
+.middle_links{
+    display: flex;
+    padding-top: 32px;
+    gap: 24px;
+    align-items: center
+}
+#book_link_middle {
+    background-color: #0070A0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFFFFF;
+    width: 175px;
+    height: 43px;
+}
+.trusted{
+    padding-top: 80px;
+    padding-left: 180px;
+    width: 1230px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    font-size: 24px;
+    line-height: 37.5px
+}
+.trusted_images{
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+    gap: 60px;
+}
+
+.image_board {
+    scale: 1.25;
+}
+
+.bottom{
+    display: flex;
+    justify-content: center;
+    padding-top: 48px;
+    max-width: 1130px;
+
+    margin: 0 auto;
+
+    padding-bottom: 30px;
+    border-bottom: 1px #ebdede solid;
+}
+
+.container_bottom{
+    width: 280px;
+    height: 280px;
+}
+
+.bottom_logo{
+    width: 640px;
+    height: 280px;
+}
+
+.logo_bottom{
+    padding-bottom: 20px;
+}
+
+.bottom_text{
+    font-size: 13px;
+    letter-spacing: 0.2px;
+}
+
+.bottom_title{
+    font-size: 15px;
+    letter-spacing: 0.2px;
+    padding-bottom: 30px;
+}
+
+.bottom_info,.mail{
+    font-size: 13px;
+    letter-spacing: 0.2px;
+    padding-bottom: 10px;
+    color: #626A72
+}
+
+.copyrate {
+    max-width: 1130px;
+    width: 100%;
+    margin: 0 auto;
+    padding-top: 36px;
+}
+
+.copytrate_bold {
+    color: #0070A0;
+    font-weight: bold;
+    padding-bottom: 32px;
+}
+
+.link_image{
+    display: flex;
+    justify-content: right;
+    padding-right: 155px;
+    padding-bottom: 16px;
+    gap: 20px;
+}
+
+.link_foto{
+    height: 22px;
+    width: 22px;
+}
+
+.mail{
+    padding-right: 215px;
+}
+
+.mail_line{
+    width: 100%;
+    height: 1px;
+    border: none;
+    background-color: #C2CDD8;
+}
+
+.email{
+    display: flex;
+    justify-content: right;
+}
